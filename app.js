@@ -1,1 +1,1 @@
-alert("new feature 1")
+alert("new feature 2")
